@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Job Application Automation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Job Application Automation System</h1>
+
+<div class="box">
+<h2>Candidate Details</h2>
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="email" id="email" placeholder="Gmail ID">
+<input type="text" id="phone" placeholder="Phone Number">
+<input type="text" id="role" placeholder="Job Role">
+<input type="file">
+
+<button onclick="saveProfile()">Save Profile</button>
+<p id="status"></p>
+</div>
+
+<div class="box">
+<h2>Select Job Portals</h2>
+
+<label><input type="checkbox"> Indeed</label>
+<label><input type="checkbox"> Infosys Careers</label>
+<label><input type="checkbox"> Capgemini</label>
+<label><input type="checkbox"> Randstad</label>
+<label><input type="checkbox"> Apex Systems</label>
+
+<br><br>
+<button onclick="searchJobs()">Search Jobs</button>
+</div>
+
+<div class="box">
+<h2>Job Results</h2>
+
+<table id="jobs">
+<tr>
+<th>Company</th>
+<th>Role</th>
+<th>Location</th>
+<th>Status</th>
+</tr>
+</table>
+
+</div>
+
+<div class="box">
+<h2>Automatic Application</h2>
+
+<button onclick="applyJobs()">Apply Automatically</button>
+
+<div id="progress"></div>
+
+</div>
+
+<div class="box">
+<h2>Dashboard</h2>
+
+<p>Total Applied : <span id="total">0</span></p>
+<p>Successful : <span id="success">0</span></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
